@@ -493,7 +493,7 @@ function pereNoel(now,raw,f){
   if(!pn)pn={x:-m,y:OY+545*S,vx:(W+2*m)/420,vy:0,choc:-9,livre:true,rire:null,bulle:''};
   const p=pn;p.x+=p.vx*f;p.y+=p.vy*f;
   if(p.livre){
-    if(p.rire===null&&p.x>m*.3){p.rire=now;p.bulle='Ho hoo hooow ! Joyeux Noël, mon enfant !';hoho();tVoix=setTimeout(()=>voixPereNoel('Joyeux Noël, mon enfant !'),1500)}
+    if(p.rire===null&&p.x>m*.3){p.rire=now;p.bulle='Ho hoo hooow ! Joyeux Noël, mon enfant ! de la part de AROLD "The developper 😎"';hoho();tVoix=setTimeout(()=>voixPereNoel('Joyeux Noël, mon enfant !'),1500)}
     CAD.forEach((o,i)=>{if(o.pose==null&&p.x-106*k>=OX+o.x*S){o.pose=now;if(ac)cloche(1319+i*260,ac.currentTime+.4,.7,.1)}});
     if(p.x>W-m&&CAD.every(o=>o.pose!=null)){p.livre=false;p.vx=v;p.vy=-v*.5}
   }else if(now-p.rire>10){p.rire=now;p.bulle='Ho hoo hooow !';hoho()}
